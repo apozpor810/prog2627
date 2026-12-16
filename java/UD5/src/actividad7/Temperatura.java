@@ -1,27 +1,18 @@
 package actividad7;
 
 public class Temperatura {
-
     double celsius;
-    String unidadMedida;
+    String unidad;
 
     void mostrarTemperatura() {
-        System.out.println(celsius + unidadMedida);
-        System.out.println(celsius + " es una temperatura negativa?");
-        System.out.println(esTemperaturaNegativa());
-        System.out.println("En grados Fahrenheit " + convertirAFahrenheit());
+        System.out.println("Temperatura: " + celsius + " " + unidad);
     }
 
     boolean esTemperaturaNegativa() {
-        boolean temNeg = false;
-        if (celsius < 0) {
-            temNeg = true;
-        }
-        return temNeg;
+        return celsius < 0;
     }
 
     double convertirAFahrenheit() {
-        double resultado = celsius * 9/5 + 32;        
-        return resultado;
+        return (celsius * 9.0 / 5.0) + 32;
     }
 }
